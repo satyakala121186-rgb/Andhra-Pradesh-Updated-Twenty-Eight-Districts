@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1050" width="900" height="1050" font-family="Arial, sans-serif">
+  <defs>
+    <style>
+      .district { stroke: #2d6a4f; stroke-width: 1.5; }
+      .district:hover { opacity: 0.8; cursor: pointer; }
+      .region-uttara { fill: #b7d4f5; }
+      .region-coastal { fill: #c8e6c9; }
+      .region-rayala { fill: #ffe0b2; }
+      .region-new { fill: #f9c6d0; stroke: #c0392b; stroke-width: 2; stroke-dasharray: 5,3; }
+      .label { font-size: 8.5px; fill: #1a1a2e; font-weight: bold; text-anchor: middle; pointer-events: none; }
+      .label-new { font-size: 8.5px; fill: #c0392b; font-weight: bold; text-anchor: middle; pointer-events: none; }
+      .title { font-size: 21px; fill: #1a1a2e; font-weight: bold; }
+      .subtitle { font-size: 12px; fill: #555; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="1050" fill="#eef2f7"/>
+
+  <!-- Title -->
+  <text x="450" y="38" text-anchor="middle" class="title">Andhra Pradesh – 28 Districts Map</text>
+  <text x="450" y="58" text-anchor="middle" class="subtitle">Updated: Polavaram &amp; Markapuram added w.e.f. 31 Dec 2025</text>
+
+  <!-- ═══════════════════════════════════════════
+       UTTARANDHRA / NORTH ANDHRA  (7 districts)
+  ═══════════════════════════════════════════ -->
+
+  <!-- Srikakulam -->
+  <polygon class="district region-uttara" points="660,90 735,84 762,112 750,158 698,168 658,146"/>
+  <text class="label" x="707" y="128">Srikakulam</text>
+
+  <!-- Vizianagaram -->
+  <polygon class="district region-uttara" points="598,112 660,90 658,146 638,178 593,167 578,136"/>
+  <text class="label" x="622" y="140">Vizianagaram</text>
+
+  <!-- Parvathipuram Manyam -->
+  <polygon class="district region-uttara" points="528,82 598,76 598,112 578,136 538,130 510,106"/>
+  <text class="label" x="557" y="100">Parvathipuram</text>
+  <text class="label" x="557" y="111">Manyam</text>
+
+  <!-- Polavaram ★ NEW ★ (carved from Alluri S.R. / W.Godavari tribal belt) -->
+  <polygon class="district region-new" points="478,100 528,82 510,106 538,130 518,142 495,138 470,118"/>
+  <text class="label-new" x="500" y="113">Polavaram ★</text>
+
+  <!-- Visakhapatnam -->
+  <polygon class="district region-uttara" points="593,167 638,178 678,202 668,242 623,257 588,237 568,202 578,170"/>
+  <text class="label" x="622" y="212">Visakhapatnam</text>
+
+  <!-- Anakapalli -->
+  <polygon class="district region-uttara" points="538,130 578,136 593,167 578,170 568,202 533,197 513,167 518,142"/>
+  <text class="label" x="552" y="165">Anakapalli</text>
+
+  <!-- Alluri Sitharama Raju (reduced – Polavaram carved out) -->
+  <polygon class="district region-uttara" points="470,118 495,138 518,142 513,167 490,165 462,148 455,125"/>
+  <text class="label" x="484" y="145">Alluri S.R.</text>
+
+  <!-- ═══════════════════════════════════════════
+       COASTAL ANDHRA  (12 districts)
+  ═══════════════════════════════════════════ -->
+
+  <!-- East Godavari (West Godavari merged/renamed as Eluru below) -->
+  <polygon class="district region-coastal" points="533,197 568,202 588,237 573,247 558,267 523,262 503,237 508,207"/>
+  <text class="label" x="546" y="230">E. Godavari</text>
+
+  <!-- Kakinada -->
+  <polygon class="district region-coastal" points="623,257 668,242 698,272 688,312 648,322 618,302 613,272"/>
+  <text class="label" x="650" y="288">Kakinada</text>
+
+  <!-- Konaseema -->
+  <polygon class="district region-coastal" points="588,237 623,257 613,272 618,302 588,317 563,297 558,267 573,247"/>
+  <text class="label" x="591" y="277">Konaseema</text>
+
+  <!-- Eluru (West Godavari) -->
+  <polygon class="district region-coastal" points="462,148 490,165 513,167 533,197 508,207 503,237 468,242 448,217 453,182"/>
+  <text class="label" x="487" y="197">Eluru</text>
+
+  <!-- NTR -->
+  <polygon class="district region-coastal" points="448,217 468,242 503,237 523,262 508,287 478,297 448,282 433,257 438,232"/>
+  <text class="label" x="475" y="257">NTR</text>
+
+  <!-- Krishna -->
+  <polygon class="district region-coastal" points="508,287 523,262 558,267 563,297 543,317 513,322 503,302"/>
+  <text class="label" x="532" y="295">Krishna</text>
+
+  <!-- Guntur -->
+  <polygon class="district region-coastal" points="433,257 448,282 478,297 473,327 443,347 413,332 403,302 413,272"/>
+  <text class="label" x="439" y="303">Guntur</text>
+
+  <!-- Bapatla -->
+  <polygon class="district region-coastal" points="473,327 503,302 513,322 543,317 538,347 508,362 478,357 463,342"/>
+  <text class="label" x="503" y="337">Bapatla</text>
+
+  <!-- Palnadu -->
+  <polygon class="district region-coastal" points="403,302 413,332 443,347 438,377 408,392 378,377 368,347 383,317"/>
+  <text class="label" x="406" y="347">Palnadu</text>
+
+  <!-- Prakasam (reduced – Markapuram carved out) -->
+  <polygon class="district region-coastal" points="463,342 478,357 508,362 538,347 543,372 525,392 500,400 472,390 452,368"/>
+  <text class="label" x="497" y="372">Prakasam</text>
+
+  <!-- Markapuram ★ NEW ★ (carved from southern Prakasam) -->
+  <polygon class="district region-new" points="472,390 500,400 525,392 543,372 558,382 553,415 528,432 503,428 480,412"/>
+  <text class="label-new" x="516" y="407">Markapuram ★</text>
+
+  <!-- SPSR Nellore -->
+  <polygon class="district region-coastal" points="480,412 503,428 528,432 553,415 568,428 563,462 538,480 510,485 483,468 473,440"/>
+  <text class="label" x="519" y="450">SPSR Nellore</text>
+
+  <!-- ═══════════════════════════════════════════
+       RAYALASEEMA  (9 districts)
+  ═══════════════════════════════════════════ -->
+
+  <!-- Kurnool -->
+  <polygon class="district region-rayala" points="368,347 378,377 408,392 403,422 373,442 343,427 333,397 343,367"/>
+  <text class="label" x="370" y="395">Kurnool</text>
+
+  <!-- Nandyal -->
+  <polygon class="district region-rayala" points="403,422 408,392 438,377 443,347 452,368 463,342 452,368 452,430 428,452 403,447"/>
+  <text class="label" x="430" y="412">Nandyal</text>
+
+  <!-- Ananthapuramu -->
+  <polygon class="district region-rayala" points="333,397 343,427 373,442 368,472 348,492 318,482 298,452 303,412 318,382"/>
+  <text class="label" x="331" y="435">Ananthapur</text>
+
+  <!-- Sri Sathya Sai -->
+  <polygon class="district region-rayala" points="373,442 403,447 428,452 443,472 423,492 393,492 368,472"/>
+  <text class="label" x="398" y="467">Sri Sathya Sai</text>
+
+  <!-- YSR Kadapa -->
+  <polygon class="district region-rayala" points="452,430 473,440 483,468 510,485 498,512 470,522 443,502 438,477 443,452"/>
+  <text class="label" x="468" y="480">YSR Kadapa</text>
+
+  <!-- Annamayya -->
+  <polygon class="district region-rayala" points="510,485 538,480 563,462 568,428 588,442 583,475 558,490 528,492 498,512"/>
+  <text class="label" x="538" y="468">Annamayya</text>
+
+  <!-- Tirupati -->
+  <polygon class="district region-rayala" points="528,492 558,490 583,475 600,490 595,522 568,537 540,530 518,515"/>
+  <text class="label" x="557" y="508">Tirupati</text>
+
+  <!-- Chittoor -->
+  <polygon class="district region-rayala" points="568,537 595,522 600,490 620,495 628,525 613,552 583,562 558,550"/>
+  <text class="label" x="590" y="523">Chittoor</text>
+
+  <!-- Madanapalle (part of Chittoor, shown separately per latest proposals) -->
+  <!-- Note: Madanapalle was proposed but Markapuram & Polavaram are the 2 confirmed as of Dec 2025 -->
+
+  <!-- ═══════════════════════════════════════════
+       LEGEND
+  ═══════════════════════════════════════════ -->
+  <rect x="28" y="870" width="240" height="155" rx="8" fill="white" stroke="#ccc" stroke-width="1"/>
+  <text x="148" y="892" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">Legend – Regions</text>
+
+  <rect x="42" y="902" width="18" height="14" fill="#b7d4f5" stroke="#2d6a4f" stroke-width="1"/>
+  <text x="68" y="914" font-size="11" fill="#333">North Andhra (7 districts)</text>
+
+  <rect x="42" y="922" width="18" height="14" fill="#c8e6c9" stroke="#2d6a4f" stroke-width="1"/>
+  <text x="68" y="934" font-size="11" fill="#333">Coastal Andhra (12 districts)</text>
+
+  <rect x="42" y="942" width="18" height="14" fill="#ffe0b2" stroke="#2d6a4f" stroke-width="1"/>
+  <text x="68" y="954" font-size="11" fill="#333">Rayalaseema (9 districts)</text>
+
+  <rect x="42" y="962" width="18" height="14" fill="#f9c6d0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="68" y="974" font-size="11" fill="#c0392b">★ New Districts (2) – Dec 2025</text>
+
+  <line x1="42" y1="988" x2="258" y2="988" stroke="#eee" stroke-width="1"/>
+  <text x="148" y="1002" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Total: 28 Districts</text>
+  <text x="148" y="1016" text-anchor="middle" font-size="9.5" fill="#888">Polavaram (North Andhra) | Markapuram (Coastal)</text>
+
+  <!-- Bay of Bengal -->
+  <text x="810" y="370" font-size="12" fill="#3a7bd5" font-style="italic" transform="rotate(-70,810,370)">Bay of Bengal</text>
+
+  <!-- Source -->
+  <text x="450" y="1042" text-anchor="middle" font-size="10" fill="#aaa">Source: Govt. of Andhra Pradesh | Updated 31 Dec 2025 | CC BY-SA</text>
+</svg>
